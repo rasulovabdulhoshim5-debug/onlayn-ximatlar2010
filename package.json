@@ -1,0 +1,15 @@
+{
+  "name": "servio-telegram-direct",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "description": "SERVIO — 90 xizmatli platforma. Buyurtmalar bevosita Telegram botga yuboriladi.",
+  "scripts": {
+    "check": "node scripts/build-check.mjs",
+    "test": "npm run check && node scripts/smoke-test.mjs",
+    "build": "npm run test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

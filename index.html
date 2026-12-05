@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="SERVIO — 90 ta xizmat bir platformada. Ko‘k aksentli shaffof shisha dizayndagi onlayn xizmatlar katalogi va buyurtma platformasi.">
+  <title>SERVIO — Onlayn xizmatlar platformasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./services.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="intro-splash" id="introSplash" role="status" aria-label="SERVIO — Onlayn xizmatlar">
+    <div class="intro-glow"></div><div class="intro-mark"><img src="./servio-logo.webp" alt="SERVIO logotipi"></div>
+    <div class="intro-brand">SERVIO</div><div class="intro-caption">ONLAYN XIZMATLAR</div>
+    <div class="intro-progress"><span></span></div>
+  </div>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="SERVIO bosh sahifa"><span class="brand-symbol"><img src="./servio-logo.webp" alt=""></span><span class="brand-word">SERVIO</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Asosiy navigatsiya">
+      <span class="nav-glass-indicator" id="navIndicator" aria-hidden="true"></span>
+      <a href="#top" data-nav="top" class="active">Bosh sahifa</a>
+      <a href="#catalog" data-nav="catalog">Xizmatlar</a>
+      <a href="#how" data-nav="how">Qanday ishlaydi</a>
+      <a href="#about" data-nav="about">Biz haqimizda</a>
+      <a href="#contact" data-nav="contact">Aloqa</a>
+    </nav>
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Kun rejimiga o‘tish" title="Tun / kun rejimi"><span class="theme-track"><span class="theme-orb"></span></span><span class="theme-label">Tun</span></button>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="Tugma tovushlarini o‘chirish" aria-pressed="true" title="Tovushlar yoqilgan"><span class="sound-glyph">♫</span><span class="sound-label">Ovoz yoqilgan</span></button>
+      <a class="button button-primary header-cta" href="#catalog">Xizmat tanlash <span>↗</span></a>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-main">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-pulse"></span> XIZMATLAR EKOTIZIMI <span class="eyebrow-line"></span> UZBEKISTAN</div>
+          <h1>Kerakli xizmat.<br><em>Bitta manzilda.</em></h1>
+          <p class="hero-description">Raqamli loyihalar, hujjatlar, ta’lim, sug‘urta va kundalik vazifalar uchun ishonchli xizmatlarni bir joydan toping.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="button button-primary button-large">Katalogni ko‘rish <span>↗</span></a>
+            <a href="#how" class="button button-ghost button-large"><span class="play-mark">▶</span> Ishlash tartibi</a>
+          </div>
+          <div class="hero-proof"><div class="proof-avatars"><span>IT</span><span>DX</span><span>+</span></div><div><strong>90 ta xizmat yo‘nalishi</strong><small>Bir platformada, qulay buyurtma bilan</small></div></div>
+        </div>
+        <div class="hero-visual" aria-label="SERVIO xizmat platformasi tasviri">
+          <div class="hero-photo hero-photo-main"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1500&q=88" alt="Zamonaviy ish stoli va dasturlash muhiti" fetchpriority="high" onerror="if(!this.dataset.fallbackUsed){this.dataset.fallbackUsed='1';this.src='/images/it.webp';this.parentElement.classList.add('image-local')}else{this.hidden=true;this.parentElement.classList.add('image-failed')}"></div>
+          <div class="hero-photo hero-photo-small"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=85" alt="Jamoaviy biznes uchrashuvi" onerror="if(!this.dataset.fallbackUsed){this.dataset.fallbackUsed='1';this.src='/images/business.webp';this.parentElement.classList.add('image-local')}else{this.hidden=true;this.parentElement.classList.add('image-failed')}"></div>
+          <div class="hero-visual-shade"></div>
+          <div class="visual-topline"><span><i></i> SERVIO SERVICE HUB</span><span>№ 001 — 090</span></div>
+          <div class="visual-bottom"><div><small>IMKONIYATLAR</small><strong>Cheksiz.</strong></div><div class="visual-circle">↗</div></div>
+          <div class="floating-stat"><span class="stat-icon">✳</span><div><b>90</b><small>professional xizmat</small></div><span class="stat-live">LIVE</span></div>
+          <div class="floating-tag"><span>⌘</span> Raqamli yechimlar</div>
+        </div>
+      </div>
+      <div class="hero-bottomline"><span>01 / XIZMATLAR PLATFORMASI</span><div></div><span>PASTGA TUSHING <b>↓</b></span></div>
+    </section>
+
+    <section class="metrics-strip" aria-label="Platforma ko‘rsatkichlari">
+      <div class="metric-item"><strong>90<span>+</span></strong><span>Xizmat turi</span></div>
+      <div class="metric-item"><strong>09</strong><span>Asosiy kategoriya</span></div>
+      <div class="metric-item"><strong>01</strong><span>Yagona buyurtma markazi</span></div>
+      <div class="metric-item metric-note"><span class="metric-dot"></span><span>Onlayn murojaat<br>24/7 qabul qilinadi</span></div>
+    </section>
+
+    <section class="catalog-section section-shell" id="catalog">
+      <div class="section-heading catalog-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> XIZMATLAR KATALOGI</div><h2>Qanday yordam<br><em>kerak bo‘ladi?</em></h2></div>
+        <div class="heading-aside"><p>Yo‘nalishni tanlang yoki qidiruvdan foydalaning. Har bir xizmat uchun alohida buyurtma formasi mavjud.</p><div class="catalog-live"><span></span> KATALOG YANGILANDI <b>90 / 90</b></div></div>
+      </div>
+      <div class="catalog-tools">
+        <label class="catalog-search"><span class="search-symbol">⌕</span><input id="serviceSearch" type="search" autocomplete="off" placeholder="Xizmat nomi yoki kalit so‘zni kiriting..."><kbd>⌘ K</kbd></label>
+        <div class="catalog-utilities"><button class="utility-button active" id="allServicesButton" type="button">Barchasi <b id="allCount">90</b></button><button class="utility-button" id="favoritesButton" type="button">♡ Tanlangan <b id="favoriteCount">0</b></button><button class="utility-button" id="recentServicesButton" type="button">◷ Yaqinda <b id="recentCount">0</b></button></div>
+      </div>
+      <div class="category-scroller" id="categoryTabs" aria-label="Xizmat kategoriyalari"></div>
+      <div class="catalog-subhead"><div><span class="catalog-kicker">TANLANGAN YO‘NALISH</span><h3 id="catalogTitle">Barcha xizmatlar</h3></div><div class="catalog-result"><strong id="resultCount">90</strong><span>ta xizmat topildi</span></div></div>
+      <div class="services-grid" id="servicesGrid" aria-live="polite"></div>
+      <div class="catalog-footer"><span id="showingCount">90 tadan 12 tasi ko‘rsatilmoqda</span><button class="button button-outline" id="loadMoreButton" type="button">Yana xizmatlar <span>↓</span></button></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-shell">
+        <div class="section-heading how-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> QULAY VA TUSHUNARLI</div><h2>Uch qadam.<br><em>Kerakli natija.</em></h2></div><p>Murakkab jarayonlarsiz. Xizmatni tanlang, ma’lumotlarni yuboring va mutaxassis bilan bog‘laning.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-top"><span>01 / TANLASH</span><span class="step-icon">⌕</span></div><div class="step-illustration search-illustration"><div class="mini-search">⌕ <i>Kerakli xizmat...</i></div><div class="mini-result"><span>⌘</span><b>Veb-sayt yaratish</b><small>IT va dasturlash</small></div></div><h3>Xizmatni toping</h3><p>90 ta xizmat orasidan o‘zingizga kerakli yo‘nalishni tanlang.</p></article>
+          <article class="step-card"><div class="step-top"><span>02 / BUYURTMA</span><span class="step-icon">↗</span></div><div class="step-illustration form-illustration"><div class="mini-form"><span>BUYURTMA FORMASI</span><i></i><i></i><i class="short"></i><b>Yuborish ↗</b></div></div><h3>So‘rov yuboring</h3><p>Xizmatga mos maydonlarni to‘ldiring va aloqa ma’lumotlaringizni qoldiring.</p></article>
+          <article class="step-card"><div class="step-top"><span>03 / NATIJA</span><span class="step-icon">✓</span></div><div class="step-illustration result-illustration"><div class="result-orbit"><span>✓</span></div><div class="result-note"><b>So‘rov qabul qilindi</b><small>Telegram orqali xabar</small></div></div><h3>Aloqaga chiqamiz</h3><p>So‘rovingiz Telegram orqali mutaxassisga yetkaziladi. Mutaxassis siz bilan bog‘lanib, tafsilotlarni kelishadi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-visual"><div class="about-photo-main"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Birgalikda ishlayotgan professional jamoa" loading="lazy" onerror="if(!this.dataset.fallbackUsed){this.dataset.fallbackUsed='1';this.src='/images/business.webp';this.parentElement.classList.add('image-local')}else{this.hidden=true;this.parentElement.classList.add('image-failed')}"></div><div class="about-photo-small"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=650&q=85" alt="Biznes rejalashtirish" loading="lazy" onerror="if(!this.dataset.fallbackUsed){this.dataset.fallbackUsed='1';this.src='/images/creative.webp';this.parentElement.classList.add('image-local')}else{this.hidden=true;this.parentElement.classList.add('image-failed')}"></div><div class="about-stamp"><img src="/servio-logo.webp" alt="SERVIO"><small>SMART<br>SERVICE<br>PLATFORM</small></div><div class="about-caption">BARCHA YECHIMLAR<br><b>BIR JOYDA.</b></div></div>
+      <div class="about-copy"><div class="eyebrow"><span class="eyebrow-line"></span> SERVIO NIMA?</div><h2>Vaqtingizni<br><em>qadrlaydigan</em><br>platforma.</h2><p>SERVIO — turli sohalardagi xizmatlarni bitta raqamli maydonda jamlaydi. Maqsadimiz — kerakli xizmatni topish va buyurtma berish jarayonini sodda, tushunarli va qulay qilish.</p><div class="about-points"><div><span>✓</span><div><b>Turli yo‘nalishlar</b><small>IT, ta’lim, hujjat, biznes va kundalik xizmatlar</small></div></div><div><span>✓</span><div><b>Aniq buyurtma formasi</b><small>Har bir xizmatga mos savollar va ma’lumotlar</small></div></div><div><span>✓</span><div><b>Markaziy boshqaruv</b><small>Buyurtmalar to‘g‘ridan-to‘g‘ri Telegram botga boradi</small></div></div></div><a href="#catalog" class="text-arrow">Barcha xizmatlarni ko‘rish <span>↗</span></a></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-shell contact-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> BOSHLASHGA TAYYORMISIZ?</div><h2>Kerakli xizmatni<br><em>hoziroq toping.</em></h2><p>Katalogdan xizmatni tanlang yoki savolingiz bo‘lsa, bizga qo‘ng‘iroq qiling.</p><a class="contact-phone" href="tel:+998932024281"><span class="contact-phone-icon">☎</span><span><small>BOG‘LANISH UCHUN</small><b>+998 93 202 42 81</b></span><span class="contact-phone-arrow">↗</span></a></div><div class="contact-actions"><a href="#catalog" class="button button-primary button-large">Xizmat tanlash <span>↗</span></a><a class="button button-ghost button-large" href="tel:+998932024281">Qo‘ng‘iroq qilish <span>☎</span></a></div><div class="contact-orb" aria-hidden="true"></div></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top section-shell"><a class="brand" href="#top"><span class="brand-symbol"><img src="./servio-logo.webp" alt=""></span><span class="brand-word">SERVIO</span></a><p>Kerakli xizmatlar — bitta platformada.</p><a href="#top" class="back-top">YUQORIGA <span>↑</span></a></div>
+    <div class="footer-bottom section-shell"><span>© <b id="currentYear"></b> SERVIO. Barcha huquqlar himoyalangan.</span><a href="tel:+998932024281">+998 93 202 42 81</a><span>BUILT FOR EVERYDAY SOLUTIONS</span><span>TO‘G‘RIDAN-TO‘G‘RI TELEGRAM BUYURTMA</span></div>
+  </footer>
+
+  <dialog class="order-dialog" id="orderDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <button class="dialog-close" id="closeDialog" type="button" aria-label="Yopish">×</button>
+      <div class="dialog-image" id="dialogImage"><span class="dialog-image-label">SERVIO / BUYURTMA</span></div>
+      <div class="dialog-content"><div class="eyebrow"><span class="eyebrow-line"></span> YANGI MUROJAAT</div><div class="dialog-category" id="dialogCategory">XIZMAT YO‘NALISHI</div><h2 id="dialogTitle">Xizmat buyurtma qilish</h2><p class="dialog-description" id="dialogDescription"></p>
+        <form id="orderForm" class="order-form">
+          <input type="hidden" name="serviceId" id="selectedServiceId">
+          <div class="form-grid" id="dynamicFields"></div>
+          <div class="form-divider"></div>
+          <div class="form-grid form-grid-contact">
+            <label class="form-field"><span>Ism familiyangiz <i>*</i></span><input name="name" required minlength="2" maxlength="80" placeholder="Ism familiya" autocomplete="name"></label>
+            <label class="form-field"><span>Telefon raqamingiz <i>*</i></span><input name="phone" required minlength="7" maxlength="32" placeholder="+998 90 123 45 67" autocomplete="tel"></label>
+            <label class="form-field"><span>Budjet <small>(ixtiyoriy)</small></span><select name="budget"><option value="">Kelishiladi</option><option>1 mln so‘mgacha</option><option>1–3 mln so‘m</option><option>3–5 mln so‘m</option><option>5–10 mln so‘m</option><option>10 mln so‘mdan yuqori</option></select></label>
+            <label class="form-field"><span>Qanday bog‘lanamiz?</span><select name="preferredContact"><option>Telefon</option><option>Telegram</option></select></label>
+          </div>
+          <div class="form-status" id="formStatus" role="status"></div>
+          <button class="button button-primary submit-order" type="submit">Buyurtmani yuborish <span>↗</span></button>
+          <small class="form-privacy">Ma’lumotlaringiz faqat murojaatingiz bo‘yicha bog‘lanish uchun ishlatiladi.</small>
+        </form>
+        <section class="order-success-panel" id="orderSuccess" hidden role="status" aria-live="polite">
+          <div class="success-check-orbit" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false"><path d="M17 33.5 27 43l21-23" /></svg>
+          </div>
+          <span class="success-eyebrow">SERVIO · TELEGRAM</span>
+          <h3>Buyurtmangiz yuborildi!</h3>
+          <p id="successMessage">Ma’lumotlaringiz Telegram operatoriga muvaffaqiyatli yetkazildi. Mutaxassis tez orada siz bilan bog‘lanadi.</p>
+          <div class="success-order-ref">Buyurtma raqami <strong id="successOrderId">—</strong></div>
+          <button class="button button-primary success-close" id="successClose" type="button">Tushunarli <span>✓</span></button>
+        </section>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
